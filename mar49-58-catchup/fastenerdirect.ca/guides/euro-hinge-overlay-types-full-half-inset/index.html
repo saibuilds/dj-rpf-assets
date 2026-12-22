@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Full Overlay vs Half Overlay Hinge Selection</title>
+  
+  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#faf7f2;color:#0f172a;line-height:1.65}
+    .hdr{background:#fff;border-bottom:2px solid #1c1917;padding:13px 18px;display:flex;justify-content:space-between;align-items:center}
+    .hdr a{text-decoration:none;font-weight:800;color:#1c1917}
+    .wrap{max-width:760px;margin:32px auto 56px;padding:0 18px}
+    .qa{background:#fff;border-left:4px solid #d97706;padding:18px 20px;border-radius:10px;margin:18px 0 24px;box-shadow:0 6px 20px rgba(15,23,42,.05)}
+    .cta{display:inline-block;background:#d97706;color:#fff;padding:13px 20px;border-radius:10px;font-weight:800;text-decoration:none;margin-top:12px}
+  
+/* UNIQUE_BRAND_THEME_V2: Heavy-Duty Contractor Safety-Orange & Gunmetal */
+:root{--navy:#1c1917!important;--teal:#ea580c!important;--teal-d:#c2410c!important;--bg:#f5f5f4!important;--line:#d6d3d1!important}
+body{background:#f5f5f4!important}
+.hdr{border-bottom:3px solid #ea580c!important}
+.hero{background:linear-gradient(95deg,rgba(28,25,23,.95) 0%,rgba(41,37,36,.84) 58%,rgba(154,52,18,.68) 100%),url('/assets/hero.webp') center/cover no-repeat!important}
+.btn,.nav-btn,.f-btn{border-radius:4px!important;font-weight:900!important;text-transform:uppercase!important;letter-spacing:.03em!important}
+.svc-c,.pr-c,.rev-c,.hero-form{border-radius:6px!important;border:2px solid #d6d3d1!important}
+.ribbon{background:#1c1917!important;border-top:3px solid #ea580c!important}
+.hero-checks span::before{color:#fb923c!important}
+  
+/* MOBBIN_UX_POLISH_V1 */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;-webkit-tap-highlight-color:transparent;text-rendering:optimizeLegibility}
+.hdr{background:rgba(255,255,255,.92)!important;backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);transition:box-shadow .2s ease}
+.hdr-in{min-height:62px}
+.hdr .brand img{height:40px!important;width:auto!important;max-width:210px;object-fit:contain}
+.btn,.nav-btn,.f-btn,.cta,.mob-call,.mob-go{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .16s cubic-bezier(.22,1,.36,1),box-shadow .2s ease,background-color .18s ease,border-color .18s ease}
+.btn:hover,.nav-btn:hover,.cta:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(15,23,42,.14)}
+.btn:active,.nav-btn:active,.cta:active,.card-opt:active,.chip-opt:active,.rpf-ans:active,.fg-btn:active{transform:scale(.982)!important}
+.hf-in,.in,input[type="text"],input[type="tel"],input[type="email"],select,textarea{font-size:16px!important;min-height:48px;transition:border-color .18s ease,box-shadow .18s ease,background-color .18s ease}
+.hf-in:focus,.in:focus,input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal,var(--a,var(--cta,#059669)))!important;box-shadow:0 0 0 3px rgba(15,157,122,.18)!important;background:#fff!important}
+:focus-visible{outline:2px solid var(--teal,var(--a,#059669));outline-offset:2px}
+.svc-c,.pr-c,.rev-c{transition:transform .22s cubic-bezier(.22,1,.36,1),box-shadow .22s ease}
+@media(hover:hover){.svc-c:hover,.pr-c:hover,.rev-c:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(15,23,42,.09)!important}}
+.ribbon .rib-i strong{color:#ffffff!important;font-size:15.5px;letter-spacing:-.01em}
+.ribbon .rib-i span{color:rgba(255,255,255,.84)!important;font-size:12.5px}
+.cabinetspray-light-ribbon .rib-i strong{color:var(--navy)!important}
+.cabinetspray-light-ribbon .rib-i span{color:var(--body)!important}
+.step.on,.card:not([hidden]){animation:mobbinStepIn .24s cubic-bezier(.22,1,.36,1)}
+@keyframes mobbinStepIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.card-opt,.chip-opt,.rpf-ans,.fg-btn{min-height:54px;-webkit-tap-highlight-color:transparent;transition:transform .15s ease,border-color .16s ease,background-color .16s ease,box-shadow .18s ease}
+.prog{height:8px!important;border-radius:999px;background:rgba(15,23,42,.08)!important}
+@media(max-width:720px){
+  .hdr-in{padding:10px 14px;min-height:56px}
+  .hdr .brand img{height:36px!important;max-width:175px}
+  .hero h1{font-size:clamp(1.65rem,7vw,2.15rem)!important;line-height:1.12!important}
+  .hero-form{padding:18px 16px!important}
+  .sec{padding:32px 14px!important}
+  .wrap{margin:12px auto 96px!important;padding:0 12px!important}
+  .box,.card{padding:18px 15px!important}
+  .grid{grid-template-columns:1fr!important;gap:10px!important}
+  .mob,.mob-bar{padding:10px 12px calc(10px + env(safe-area-inset-bottom))!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .ftr{padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}
+}
+
+/* MODERN_WEB_GUIDANCE_V1 */
+@view-transition{navigation:auto}
+h1,h2,h3,.q-h{text-wrap:balance}
+p,.hero-sub,.q-sub{text-wrap:pretty}
+input:user-invalid{border-color:#dc2626!important}
+footer,section.faq,section.areas{content-visibility:auto;contain-intrinsic-size:1px 500px}
+</style>
+
+
+<!-- PORTFOLIO_RESPONSIVE_SYSTEM_V2 -->
+<style>
+/* Mobile-First Responsive System, Touch Targets, Safe Areas & Reduced Motion */
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body { overflow-x: clip; }
+img, video, canvas, svg { max-width: 100%; }
+main.wrap { padding-bottom: 20px !important; margin-bottom: 0 !important; }
+section.pm-wrap { margin-top: 16px !important; }
+input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+select, textarea { font-size: 16px !important; min-height: 48px; }
+button, .cta, .opt, .sw, input[type="submit"] { min-height: 44px; }
+.nl-blur-card { max-width: min(340px, calc(100vw - 24px)) !important; }
+
+/* Scroll Animation Stages — Desktop & Mobile Adapted (Zero Wasted Black Space) */
+.fs-track, .sc-track, .djff-track, .ff-track {
+  position: relative !important;
+  height: 150vh !important;
+  margin: 0 !important;
+}
+.fs-sticky, .sc-sticky, .djff-sticky, .ff-sticky {
+  position: sticky !important;
+  top: 58px !important;
+  height: calc(100dvh - 58px) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 12px 18px !important;
+}
+.fs-stage, .sc-stage, .djff-stage, .ff-stage {
+  position: relative !important;
+  width: min(96vw, 1280px) !important;
+  height: calc(100dvh - 86px) !important;
+  max-height: 760px !important;
+  aspect-ratio: auto !important;
+  border-radius: 20px !important;
+  overflow: hidden !important;
+}
+.fs-stage canvas, .sc-stage canvas, .djff-stage canvas, .ff-stage canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+.fs-scrim, .sc-scrim, .djff-scrim, .ff-scrim {
+  background: linear-gradient(180deg, rgba(6,10,18,.14) 0%, rgba(6,10,18,.04) 42%, rgba(6,10,18,.84) 100%) !important;
+}
+.fs-mid {
+  inset: auto 0 74px 0 !important;
+  justify-content: flex-end !important;
+  padding: 0 20px !important;
+}
+.fs-dots {
+  bottom: 22px !important;
+  gap: 8px !important;
+  max-width: calc(100% - 24px) !important;
+  flex-wrap: nowrap !important;
+}
+.fs-dot { white-space: nowrap !important; }
+
+@media (max-width: 768px) {
+  .fs-track, .sc-track, .djff-track, .ff-track {
+    height: 145svh !important;
+  }
+  .fs-sticky, .sc-sticky, .djff-sticky, .ff-sticky {
+    top: 56px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+  .fs-stage, .sc-stage, .djff-stage, .ff-stage {
+    width: 100% !important;
+    height: calc(100dvh - 56px) !important;
+    min-height: 440px !important;
+    max-height: 760px !important;
+    border-radius: 0 !important;
+    border-left: 0 !important;
+    border-right: 0 !important;
+  }
+  /* Account for fixed bottom CTA bar on homepages with .fs-stage */
+  .fs-stage {
+    height: calc(100dvh - 126px) !important;
+    min-height: 430px !important;
+    max-height: 680px !important;
+  }
+  .fs-mid {
+    inset: auto 0 66px 0 !important;
+    padding: 0 16px !important;
+  }
+  .fs-mid h2 {
+    font-size: clamp(20px, 5.4vw, 28px) !important;
+    line-height: 1.15 !important;
+    margin-bottom: 6px !important;
+  }
+  .fs-mid p {
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+  }
+  .fs-dots {
+    bottom: 18px !important;
+    gap: 5px !important;
+  }
+  .fs-dot {
+    font-size: 11px !important;
+    padding: 5px 8px !important;
+  }
+  .sc-mid {
+    bottom: 80px !important;
+    padding: 0 16px !important;
+  }
+  /* Mobile-first taller aspect ratios instead of tiny 16:9 boxes */
+  .kv-stage, .kv-photo-stage {
+    aspect-ratio: 4 / 3 !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .fs-dot {
+    font-size: 10px !important;
+    padding: 4px 6px !important;
+  }
+  .grid2 {
+    gap: 8px !important;
+  }
+  .f-card {
+    padding: 18px 14px !important;
+  }
+}
+
+/* Reduced-Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .fs-track, .sc-track, .djff-track, .ff-track { height: auto !important; }
+  .fs-sticky, .sc-sticky, .djff-sticky, .ff-sticky {
+    position: relative !important;
+    top: 0 !important;
+    height: auto !important;
+  }
+  .mq-track { animation: none !important; }
+  .s3d-card { transform: none !important; transition: none !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+<!-- /PORTFOLIO_RESPONSIVE_SYSTEM_V2 -->
+
+<meta name="description" content="Compare full overlay, half overlay and inset doors using a shared partition example, then choose the hinge arm, plate height and cup position together."><link rel="canonical" href="https://fastenerdirect.ca/guides/euro-hinge-overlay-types-full-half-inset/"><meta property="og:type" content="article"><meta property="og:title" content="Full Overlay vs Half Overlay Hinge Selection"><meta property="og:description" content="Compare full overlay, half overlay and inset doors using a shared partition example, then choose the hinge arm, plate height and cup position together."><meta property="og:url" content="https://fastenerdirect.ca/guides/euro-hinge-overlay-types-full-half-inset/"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Full Overlay vs Half Overlay Hinge Selection","description":"Compare full overlay, half overlay and inset doors using a shared partition example, then choose the hinge arm, plate height and cup position together.","mainEntityOfPage":"https://fastenerdirect.ca/guides/euro-hinge-overlay-types-full-half-inset/","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Organization","name":"Fastener Direct Canada","url":"https://fastenerdirect.ca/"},"publisher":{"@type":"Organization","name":"Fastener Direct Canada","url":"https://fastenerdirect.ca/"},"inLanguage":"en-CA"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fastenerdirect.ca/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://fastenerdirect.ca/guides/"},{"@type":"ListItem","position":3,"name":"Full overlay vs half overlay hinge layouts","item":"https://fastenerdirect.ca/guides/euro-hinge-overlay-types-full-half-inset/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I change overlay with the side adjustment screw alone?","acceptedAnswer":{"@type":"Answer","text":"You can fine-tune the reveal within the specified range. A change from a shared divider to a full side usually needs a different hardware combination."}},{"@type":"Question","name":"Does soft close affect the overlay calculation?","acceptedAnswer":{"@type":"Answer","text":"Damping controls the final movement. Use the geometry chart for the exact damped hinge you plan to fit."}},{"@type":"Question","name":"How do I measure overlay on a face frame?","acceptedAnswer":{"@type":"Answer","text":"Measure how far the door covers the frame stile from the opening. Choose a hinge and mounting arrangement intended for that frame."}}]}</script></head>
+<body>
+  <header class="hdr"><a href="/"><img src="/assets/fastenerdirect-logo.webp" alt="Fastener Direct" style="height:38px;width:auto;display:block"></a><a href="/quote/" style="background:#d97706;color:#fff;padding:8px 14px;border-radius:8px;font-size:14px">Get Price &#8250;</a></header>
+  <main class="wrap"><style>.fx{--a:#b07d3b}.hdr{position:sticky;top:0;z-index:40}.fx-quiz{background:#fff;border:1px solid #e2dccf;border-radius:18px;padding:20px;margin:26px 0;box-shadow:0 6px 24px rgba(15,23,42,.06)}.fx-pillrow{display:flex;align-items:center;gap:10px;margin-bottom:10px}.fx-line{flex:1;height:1px;background:#e2dccf}.fx-pill{background:var(--a);color:#fff;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 12px;border-radius:999px}.fx-segs{display:flex;gap:6px;margin:0 0 12px}.fx-seg{flex:1;height:5px;border-radius:9px;background:#e9e4da}.fx-seg.on{background:var(--a)}.fx-step{display:none}.fx-step.on{display:block}.fx-q{font-size:1.15rem;font-weight:800;margin:0 0 12px}.fx-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fx-opt{border:1.5px solid #e2dccf;background:#fbfaf7;border-radius:12px;padding:14px 10px;font:inherit;font-weight:700;cursor:pointer;text-align:center}.fx-opt:hover,.fx-opt:focus{border-color:var(--a);outline:none}.fx-trust{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:12.5px;color:#475569}.fx-trust span:before{content:"\2713  ";color:var(--a);font-weight:800}.fx-cta{display:inline-block;background:var(--a);color:#fff;font-weight:800;padding:12px 18px;border-radius:999px;text-decoration:none}.fx-mid{border-left:4px solid var(--a);background:#fbfaf7;padding:14px 16px;border-radius:10px;margin:22px 0}.fx-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e2dccf;box-shadow:0 -4px 18px rgba(0,0,0,.08)}.fx-bar a{flex:1;text-align:center;padding:12px;border-radius:999px;font-weight:800;text-decoration:none}.fx-bar .p{background:var(--a);color:#fff}.fx-bar .s{border:1.5px solid var(--a);color:#0f172a}@media(max-width:760px){.fx-bar{display:flex}body{padding-bottom:76px}}.fx-exit{position:fixed;inset:0;background:rgba(15,23,42,.45);display:none;align-items:center;justify-content:center;z-index:60;padding:16px}.fx-exit.on{display:flex}.fx-exit-box{background:#fff;border-radius:16px;max-width:420px;padding:22px;position:relative}.fx-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:22px;cursor:pointer}</style>
+<p style="font-size:13px;color:#64748b"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a></p>
+<h1 style="font-size:clamp(1.6rem,4.5vw,2.2rem);line-height:1.15;margin:8px 0 12px">Full overlay vs half overlay hinge layouts</h1>
+<div class="qa"><strong style="font-size:12px;text-transform:uppercase;letter-spacing:.06em">Quick answer</strong><p style="margin:6px 0 0">Use a full overlay hinge when one door covers most of its supporting cabinet side. Use a half overlay hinge when two doors hinged on opposite faces of one partition share its front edge. An inset door closes inside the opening.</p></div>
+<section class="fx fx-quiz" id="fx-quiz" data-href="/go/before-after/" data-src="guide-euro-hinge-overlay-types-full-half-inset"><div class="fx-pillrow"><span class="fx-line"></span><span class="fx-pill">3 quick questions</span><span class="fx-line"></span></div><div class="fx-segs"><div class="fx-seg on"></div><div class="fx-seg"></div><div class="fx-seg"></div></div><div class="fx-step on" data-s="1"><p class="fx-q">What do you need?</p><div class="fx-grid"><button type="button" class="fx-opt" data-k="q1" data-v="Cabinet screws">Cabinet screws</button><button type="button" class="fx-opt" data-k="q1" data-v="Hinges">Hinges</button><button type="button" class="fx-opt" data-k="q1" data-v="Drawer slides">Drawer slides</button><button type="button" class="fx-opt" data-k="q1" data-v="Mixed hardware">Mixed hardware</button></div></div><div class="fx-step" data-s="2"><p class="fx-q">Who is it for?</p><div class="fx-grid"><button type="button" class="fx-opt" data-k="q2" data-v="Cabinet shop">Cabinet shop</button><button type="button" class="fx-opt" data-k="q2" data-v="Installer / contractor">Installer / contractor</button><button type="button" class="fx-opt" data-k="q2" data-v="Builder / GC">Builder / GC</button><button type="button" class="fx-opt" data-k="q2" data-v="Homeowner project">Homeowner project</button></div></div><div class="fx-step" data-s="3"><p class="fx-q">How much do you buy?</p><div class="fx-grid"><button type="button" class="fx-opt" data-k="q3" data-v="One job">One job</button><button type="button" class="fx-opt" data-k="q3" data-v="Monthly">Monthly</button><button type="button" class="fx-opt" data-k="q3" data-v="Ongoing trade account">Ongoing trade account</button><button type="button" class="fx-opt" data-k="q3" data-v="Not sure">Not sure</button></div></div><div class="fx-trust"><span>Built for GTA trades</span><span>Bulk &amp; case quantities</span><span>Quick quote, no obligation</span></div></section>
+<h2>Start with a view from above</h2><p>Sketch a horizontal slice through your cabinet at hinge height. Draw every vertical panel at its finished thickness, including the two sides where separate boxes touch. Add the doors in their closed position and mark each hinge with a dot. This simple drawing shows which edges the doors need to cover.</p><p>Overlay is the distance a closed door extends past the inside edge of its opening onto the supporting panel. A reveal is the part you can still see or the planned gap between adjacent fronts. Keep those measurements separate on the sketch. A door can have a large overlay and still leave a narrow reveal.</p><p>On an existing cabinet, put a strip of removable tape on the front edge of the side. With the door closed, transfer the hinge side edge of the door onto the tape. Open it and measure from the opening to your mark.</p>
+<h2>Calculate the overlay on an outside panel</h2><p>Consider an 18 mm frameless cabinet side with a planned 2 mm strip showing at the outside. Subtract that strip from the thickness and you need 16 mm of overlay. Look for that number in the hinge planning table under the plate height and boring distance you intend to use.</p><p>Full overlay hinges often have a straight arm. Treat the arm shape as a clue when sorting loose hardware. The plate underneath the arm also affects where the closed door lands. A taller plate can reduce the overlay available with a particular hinge.</p><p>Look again at two complete cabinets screwed together. Each box brings its own side to the joint. With both doors hinged there and each leaving 2 mm exposed on its own side, the resulting gap measures 4 mm. If your elevation calls for a smaller gap, revise both overlays and check opening clearance.</p>
+<h2>Divide a single partition between doors</h2><p>Now draw a wide cabinet with one 18 mm divider between two openings. Both doors hinge on the divider. With a desired 2 mm gap between their edges, you have 16 mm of panel to share. Divide that equally and each door needs 8 mm of overlay.</p><p>A half overlay hinge commonly uses a partly cranked arm to move the door towards its opening. The word half describes the shared arrangement. Taking exactly half the thickness for each door would put both edges on the centreline with no running gap.</p><p>Check the plate screw positions on both faces of a thin divider. Draw their penetration from opposite directions. If they meet, look for an approved shorter fixing, a compatible through fixing or staggered mounting positions that still suit the door machining.</p><p>A pair of doors meeting at the centre of one wide opening is a different situation. If their hinges sit at the two outside walls, those walls each support just one door. Select the hinges from the outside overlays and calculate the meeting gap separately.</p>
+<div class="fx fx-mid"><strong>Compare options for your project.</strong> Answer 3 short questions and we will point you to the right next step.<br><a class="fx-cta" style="margin-top:10px" href="/go/before-after/">Compare options for your project &rsaquo;</a></div>
+<h2>Plan inset doors from the clear opening</h2><p>For an inset front, measure the opening at the top, middle and bottom. Compare the diagonals and check the sides for bow. A front cut to an average width may bind at the narrowest point. Correct a racked box before committing to the door dimensions.</p><p>For a square 400 mm opening with a planned 2 mm gap on each side, a single inset front would measure 396 mm wide. Repeat the calculation vertically using the actual top and bottom gaps. Check that the proposed reveal allows the hinge edge to swing clear.</p><p>Inset concealed hinges often use a deeply cranked arm. Check the plate setback from the front edge of the case because the door thickness now occupies space inside the box. Include bumpers and stops when you decide where the closed face should sit.</p>
+<h2>Translate the drawing into a boring pattern</h2><p>Find the cup diameter and depth on the hinge sheet. Many cabinet hinges use a 35 mm cup. Measure the remaining material behind the bore, particularly on a door with a recessed panel or a bevel cut into the front.</p><p>Read how the chart defines boring distance. When it means the clear distance from the door edge to the rim of a 35 mm cup, add 17.5 mm to find the centre. For example, a 4 mm edge distance gives a centre 21.5 mm from the edge.</p><p>Follow that column down to the required overlay and read across to the matching plate. Keep the arm and plate codes together on your order sheet. Leave room for lateral adjustment in both directions when selecting a combination.</p>
+<h2>Swing a sample beside its neighbour</h2><p>Mount a short piece of door stock on a spare side with the chosen hardware. Clamp a second piece where the next front will sit. Ease the sample open and watch the closest approach between the corners during the first part of the swing.</p><p>Repeat with the actual edge profile and handle projection. A thick square door can need more clearance than a rounded sample. At an end wall, check whether the pull hits before an internal drawer can slide past the open door. Allow for a filler or a different hinge geometry while the layout is still adjustable.</p>
+<h2>Common questions</h2><h3>Can I change overlay with the side adjustment screw alone?</h3><p>You can fine-tune the reveal within the specified range. A change from a shared divider to a full side usually needs a different hardware combination.</p><h3>Does soft close affect the overlay calculation?</h3><p>Damping controls the final movement. Use the geometry chart for the exact damped hinge you plan to fit.</p><h3>How do I measure overlay on a face frame?</h3><p>Measure how far the door covers the frame stile from the opening. Choose a hinge and mounting arrangement intended for that frame.</p>
+<h2>Related guides</h2><ul><li><a href="/guides/hanging-upper-cabinets-screws-studs-and-rails/">What screws should you use to hang upper cabinets?</a></li><li><a href="/guides/how-to-measure-for-undermount-drawer-slides/">How to measure undermount drawer slides and size the drawer</a></li><li><a href="/guides/pocket-hole-screw-length-chart/">Pocket hole screw length chart for cabinet joinery</a></li><li><a href="/guides/why-not-to-use-drywall-screws-for-cabinets/">Why drywall screws for cabinets are a poor choice</a></li><li><a href="/guides/robertson-cabinet-screw-sizing-guide-contractors/">Contractor Guide to Robertson Cabinet Installation Screws</a></li><li><a href="/guides/soft-close-hinges-and-undermount-slides-wholesale-gta/">Buying Soft-Close Hinges &amp; Drawer Slides Wholesale in the GTA</a></li></ul>
+<div class="fx fx-mid"><strong>Compare options for your project.</strong> Answer 3 short questions and we will point you to the right next step.<br><a class="fx-cta" style="margin-top:10px" href="/go/before-after/">Compare options for your project &rsaquo;</a></div>
+<div class="fx fx-bar"><a class="p" href="/go/before-after/">Get my plan</a><a class="s" href="tel:+14168797631">Call</a></div><div class="fx fx-exit" id="fx-exit" role="dialog" aria-modal="true" aria-label="Before you go"><div class="fx-exit-box"><button class="fx-x" type="button" aria-label="Close">&times;</button><p style="font-weight:800;font-size:1.1rem;margin:0 0 6px">Before you go</p><p style="margin:0 0 14px">Want this guide applied to your own project? Three quick questions, then you choose whether to continue. No obligation.</p><a class="fx-cta" href="#fx-quiz" id="fx-exit-go">Answer 3 questions</a></div></div><script>(function(){var q=document.getElementById('fx-quiz');if(q){var a={},st=q.querySelectorAll('.fx-step'),sg=q.querySelectorAll('.fx-seg');q.addEventListener('click',function(e){var b=e.target.closest('.fx-opt');if(!b)return;a[b.dataset.k]=b.dataset.v;var s=+b.closest('.fx-step').dataset.s;if(s<st.length){st[s-1].classList.remove('on');st[s].classList.add('on');sg[s].classList.add('on');}else{var u=new URL(q.dataset.href,location.href);for(var k in a)u.searchParams.set(k,a[k]);u.searchParams.set('src',q.dataset.src);location.href=u.toString();}});}
+var x=document.getElementById('fx-exit');if(x){var shown=false;try{shown=sessionStorage.getItem('fxExit')==='1';}catch(e){}function open(){if(shown)return;shown=true;try{sessionStorage.setItem('fxExit','1');}catch(e){}x.classList.add('on');}document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)open();});x.addEventListener('click',function(e){if(e.target===x||e.target.closest('.fx-x')||e.target.id==='fx-exit-go')x.classList.remove('on');});}})();<\/script>
+<section style="max-width:1040px;margin:24px auto;padding:22px;background:#f8fafc;border:1px solid #dfe5ee;border-radius:14px;font-family:system-ui,sans-serif">
+  <h2 style="margin:0 0 10px;font-size:21px;color:#111827">Full Overlay vs. Half Overlay vs. Inset Euro Hinge Comparison</h2>
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;margin-bottom:18px">
+    <thead><tr style="background:#fef3c7"><th style="padding:10px;text-align:left">Overlay Type</th><th style="padding:10px;text-align:left">Door Coverage on 3/4" Side</th><th style="padding:10px;text-align:left">Typical Reveal Gap</th><th style="padding:10px;text-align:left">Hinge Arm Crank</th><th style="padding:10px;text-align:left">Common Application</th></tr></thead>
+    <tbody>
+      <tr><td style="padding:10px;border-top:1px solid #e2e8f0"><strong>Full Overlay</strong></td><td style="padding:10px;border-top:1px solid #e2e8f0">16mm–18mm (covers nearly full box edge)</td><td style="padding:10px;border-top:1px solid #e2e8f0">2mm–3mm between doors</td><td style="padding:10px;border-top:1px solid #e2e8f0">0mm Straight Arm</td><td style="padding:10px;border-top:1px solid #e2e8f0">Modern frameless Euro kitchens &amp; standalone boxes</td></tr>
+      <tr><td style="padding:10px;border-top:1px solid #e2e8f0"><strong>Half Overlay</strong></td><td style="padding:10px;border-top:1px solid #e2e8f0">8mm–9mm (two doors share 1 partition)</td><td style="padding:10px;border-top:1px solid #e2e8f0">2mm–3mm centre reveal</td><td style="padding:10px;border-top:1px solid #e2e8f0">9mm–9.5mm Half Crank</td><td style="padding:10px;border-top:1px solid #e2e8f0">Double-door cabinets sharing a single centre gable</td></tr>
+      <tr><td style="padding:10px;border-top:1px solid #e2e8f0"><strong>Inset</strong></td><td style="padding:10px;border-top:1px solid #e2e8f0">0mm (door sits flush inside frame)</td><td style="padding:10px;border-top:1px solid #e2e8f0">2mm uniform perimeter</td><td style="padding:10px;border-top:1px solid #e2e8f0">16mm–18mm Full Crank</td><td style="padding:10px;border-top:1px solid #e2e8f0">Custom architectural inset kitchens &amp; furniture</td></tr>
+    </tbody>
+  </table>
+  <h3 style="margin:0 0 8px;font-size:17px;color:#111827">3-Step Overlay Measuring Checklist</h3>
+  <ol style="margin:0 0 14px 18px;font-size:14px;color:#334155;line-height:1.65">
+    <li>Measure your cabinet box side thickness (standard GTA custom boxes are 3/4" / 19mm; some modular boxes are 5/8" / 16mm).</li>
+    <li>Confirm whether adjacent doors sit on separate side panels (Full Overlay) or share a single partition wall (Half Overlay).</li>
+    <li>Match the 35mm cup boring tab distance (typically 3mm–5mm) with the correct 0mm, 3mm, or 6mm mounting plate height.</li>
+  </ol>
+  <p style="margin:0;font-size:14px;color:#334155">Ordering for a shop or multi-unit job? Estimate case quantities with our <a href="/tools/bulk-order-calculator/" style="color:#d97706;font-weight:700">Contractor Bulk Order Calculator</a> or view our <a href="/cabinet-shop-hardware-and-fastener-spec-chart/" style="color:#d97706;font-weight:700">Cabinet Shop Fastener Spec Chart</a> and <a href="/guides/" style="color:#d97706;font-weight:700">Hardware Guides Hub</a>.</p>
+</section>
+</main>
+</body>
+</html>
