@@ -1,0 +1,14 @@
+# GardenSuite4You (gardensuite4you.ca)
+
+> Turnkey lot feasibility, architectural permits, utility servicing, and detached backyard garden suites and laneway homes.
+
+## Core Details
+- Official Website: https://gardensuite4you.ca/
+- Buyer Guides Hub: https://gardensuite4you.ca/guides/
+- 2026 FAQ & Benchmark Answer Hub: https://gardensuite4you.ca/2026-gta-faq-and-benchmarks/
+- Primary Service Footprint: Toronto, Mississauga, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Brampton, Etobicoke, North York, Scarborough, Oshawa, Whitby, Ajax, Pickering, Newmarket, Aurora, Hamilton, Guelph, Kitchener-Waterloo, Barrie.
+- Official Phone: (647) 692-1664
+
+## Indexing Policy
+- Indexable resource pages, city/neighbourhood pages, calculators, and /guides/ hubs are public and canonical.
+- Paid advertising landing pages under /go/ and /offers/ are intentionally marked noindex,nofollow and excluded from sitemaps.

@@ -1,0 +1,14 @@
+# Creative Marketing Inc. (creativemarketinginc.ca)
+
+> Exclusive contractor lead-generation funnels, local SEO-as-a-Funnel architecture, and AI GEO visibility systems.
+
+## Core Details
+- Official Website: https://creativemarketinginc.ca/
+- Buyer Guides Hub: https://creativemarketinginc.ca/guides/
+- 2026 FAQ & Benchmark Answer Hub: https://creativemarketinginc.ca/2026-gta-faq-and-benchmarks/
+- Primary Service Footprint: Toronto, Mississauga, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Brampton, Etobicoke, North York, Scarborough, Oshawa, Whitby, Ajax, Pickering, Newmarket, Aurora, Hamilton, Guelph, Kitchener-Waterloo, Barrie.
+- Contact Method: Online virtual review and consultation request via website.
+
+## Indexing Policy
+- Indexable resource pages, city/neighbourhood pages, calculators, and /guides/ hubs are public and canonical.
+- Paid advertising landing pages under /go/ and /offers/ are intentionally marked noindex,nofollow and excluded from sitemaps.

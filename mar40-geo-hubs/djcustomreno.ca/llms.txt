@@ -1,0 +1,14 @@
+# DJ Custom Reno (djcustomreno.ca)
+
+> Custom kitchens, bathrooms, exterior doors/windows, and legal basement suites (FREE Kitchen Included) across Toronto, Mississauga, Vaughan, Markham, Oakville, Brampton, Burlington, Durham, and Hamilton.
+
+## Core Details
+- Official Website: https://djcustomreno.ca/
+- Buyer Guides Hub: https://djcustomreno.ca/guides/
+- 2026 FAQ & Benchmark Answer Hub: https://djcustomreno.ca/2026-gta-faq-and-benchmarks/
+- Primary Service Footprint: Toronto, Mississauga, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Brampton, Etobicoke, North York, Scarborough, Oshawa, Whitby, Ajax, Pickering, Newmarket, Aurora, Hamilton, Guelph, Kitchener-Waterloo, Barrie.
+- Official Phone: (416) 879-7631
+
+## Indexing Policy
+- Indexable resource pages, city/neighbourhood pages, calculators, and /guides/ hubs are public and canonical.
+- Paid advertising landing pages under /go/ and /offers/ are intentionally marked noindex,nofollow and excluded from sitemaps.

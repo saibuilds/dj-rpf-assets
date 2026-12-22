@@ -1,0 +1,14 @@
+# ClosetDepot (closetdepot.ca)
+
+> Factory-direct 3/4-inch custom walk-in closets, reach-in organizers, and built-in pantries across the GTA.
+
+## Core Details
+- Official Website: https://closetdepot.ca/
+- Buyer Guides Hub: https://closetdepot.ca/guides/
+- 2026 FAQ & Benchmark Answer Hub: https://closetdepot.ca/2026-gta-faq-and-benchmarks/
+- Primary Service Footprint: Toronto, Mississauga, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Brampton, Etobicoke, North York, Scarborough, Oshawa, Whitby, Ajax, Pickering, Newmarket, Aurora, Hamilton, Guelph, Kitchener-Waterloo, Barrie.
+- Official Phone: (416) 879-7631
+
+## Indexing Policy
+- Indexable resource pages, city/neighbourhood pages, calculators, and /guides/ hubs are public and canonical.
+- Paid advertising landing pages under /go/ and /offers/ are intentionally marked noindex,nofollow and excluded from sitemaps.
