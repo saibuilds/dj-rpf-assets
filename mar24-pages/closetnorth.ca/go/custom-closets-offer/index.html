@@ -51,7 +51,7 @@ footer{background:var(--p);color:#94a3b8;text-align:center;padding:26px 18px;fon
 <div id="bLoader" role="status"><div class="ld-w"><div class="ld-r"></div><div class="ld-b"><img src="https://closetnorth.ca/assets/closetnorth-logo.webp" alt="Closet North" width="96" height="96"></div></div></div>
 <div id="shell">
 <div class="top"><span>LIMITED OFFER:</span> 50% OFF INSTALLATION ON CUSTOM WALK-IN CLOSETS, WARDROBES & MUDROOMS</div>
-<header><div class="hdr-in"><a href="https://closetnorth.ca/" class="brand"><span class="lframe"><img src="https://closetnorth.ca/assets/closetnorth-logo.webp" alt="Closet North"></span><span>Closet North</span></a><a class="hdr-tel" href="tel:+14168797631">(416) 879-7631</a></div></header>
+<header><div class="hdr-in"><a href="https://closetnorth.ca/" class="brand"><span class="lframe"><img src="https://closetnorth.ca/assets/closetnorth-logo.webp" alt="Closet North"></span><span>Closet North</span></a><span style="display:inline-flex;align-items:center;padding:7px 13px;border-radius:999px;background:rgba(15,23,42,.08);font-size:12px;font-weight:700">Virtual &amp; In-Home Consults</span></div></header>
 <main>
   <section class="hero"><div class="hero-grid">
     <div><span class="tag">Custom GTA Storage Specialists</span><h1>Double Your Closet Space With 50% Off Installation</h1><p class="lead">Replace sagging wire racks with floor-to-ceiling 3/4-inch Canadian shelving, velvet jewelry drawers, and warm LED lighting in just 1–2 days.</p><div class="hero-img"><img src="https://cdn.jsdelivr.net/gh/saibuilds/dj-rpf-assets@main/mar24-custom-closet-dressing.jpg" alt="Closet North" width="800" height="450"></div></div>
@@ -65,7 +65,7 @@ footer{background:var(--p);color:#94a3b8;text-align:center;padding:26px 18px;fon
   </div></section>
   <section class="sec"><div class="pillars"><div class="pil"><h3>3/4-Inch Sag-Free Panels</h3><p>Heavy-duty Canadian thermally fused melamine and birch plywood built for four seasons of coats and footwear.</p></div><div class="pil"><h3>1–2 Day Clean Install</h3><p>CNC-cut components install rapidly with wire-rack removal and hole patching included.</p></div><div class="pil"><h3>Virtual or In-Home 3D Plan</h3><p>Start with a quick Photo/Video Virtual Consult or schedule an In-Home laser measurement.</p></div></div></section>
 </main>
-<footer><strong>Closet North</strong> &middot; Serving Toronto &amp; Ontario &middot; (416) 879-7631</footer>
+<footer><strong>Closet North</strong> &middot; Serving Toronto &amp; Ontario &middot; </footer>
 </div>
 <script>
 (function(){
@@ -77,8 +77,8 @@ footer{background:var(--p);color:#94a3b8;text-align:center;padding:26px 18px;fon
   document.querySelectorAll("[data-s1]").forEach(b=>b.addEventListener("click",()=>{state.project_scope=b.dataset.s1;show(2);}));
   document.querySelectorAll("[data-c]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-c]").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");state.consult_type=b.dataset.c;}));
   window.addEventListener("pagehide",()=>{if(!state.submitted&&!state.partialSent&&state.phone){state.partialSent=true;send(Object.assign({},state,{status:"q2_name_phone_capture"}),true);}});
-  document.getElementById("b2").addEventListener("click",()=>{const n=document.getElementById("inN").value.trim(),d=document.getElementById("inP").value.replace(/\D/g,"").replace(/^1(?=\d{10}$)/,"");if(n.length<2||d.length!==10){document.getElementById("e2").hidden=false;return;}document.getElementById("e2").hidden=true;state.name=n;state.phone=d;send(Object.assign({},state,{status:"q2_name_phone_capture"}),false);show(3);});
-  document.getElementById("rf").addEventListener("submit",async e=>{e.preventDefault();if(document.getElementById("hp").value)return;const a=document.getElementById("inA").value.trim(),em=document.getElementById("inE").value.trim();if(a.length<4||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){document.getElementById("e3").hidden=false;return;}document.getElementById("e3").hidden=true;const btn=document.getElementById("b3");btn.disabled=true;btn.textContent="Confirming...";state.full_address=a;state.email=em;state.submitted=true;state.status="booked_callback";await send(state,false);document.getElementById("doneTxt").textContent="Thank you, "+state.name.split(/\s+/)[0]+"! We received your "+state.consult_type+" request.";show(4);});
+  document.getElementById("b2").addEventListener("click",()=>{const n=document.getElementById("inN").value.trim(),d=document.getElementById("inP").value.replace(/\D/g,"").replace(/^1(?=\d{10}$)/,"");if(n.length<2|d.length!==10){document.getElementById("e2").hidden=false;return;}document.getElementById("e2").hidden=true;state.name=n;state.phone=d;send(Object.assign({},state,{status:"q2_name_phone_capture"}),false);show(3);});
+  document.getElementById("rf").addEventListener("submit",async e=>{e.preventDefault();if(document.getElementById("hp").value)return;const a=document.getElementById("inA").value.trim(),em=document.getElementById("inE").value.trim();if(a.length<4|!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){document.getElementById("e3").hidden=false;return;}document.getElementById("e3").hidden=true;const btn=document.getElementById("b3");btn.disabled=true;btn.textContent="Confirming...";state.full_address=a;state.email=em;state.submitted=true;state.status="booked_callback";await send(state,false);document.getElementById("doneTxt").textContent="Thank you, "+state.name.split(/\s+/)[0]+"! We received your "+state.consult_type+" request.";show(4);});
 })();
 </script>
 </body>
