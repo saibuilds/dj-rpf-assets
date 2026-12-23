@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GTA Cold Storage, Walk-In Cooler & Freezer Buildout Estimator | CommercialBuildouts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fa;--ink:#0f172a;--acc:#0284c7;--soft:rgba(2,132,199,.10);--line:#dce4f0;--muted:#475569}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:680px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--ink);background:var(--soft);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.main{max-width:660px;margin:0 auto;padding:24px 16px 56px}
+.hero{text-align:center;margin-bottom:20px}
+.eyebrow{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:999px;margin-bottom:10px}
+h1{font-size:clamp(25px,4.5vw,33px);line-height:1.16;letter-spacing:-.02em;margin:0 0 10px}
+.sub{font-size:15.5px;color:var(--muted);margin:0 auto;max-width:560px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 14px 36px rgba(15,23,42,.07);margin-bottom:20px}
+.prog{height:6px;background:var(--soft);border-radius:999px;overflow:hidden;margin-bottom:14px}
+.prog>i{display:block;height:100%;width:20%;background:var(--acc);transition:width .25s ease}
+.step-k{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.card h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;margin-bottom:9px;cursor:pointer;font:inherit;font-size:15px;color:var(--ink);transition:border-color .15s,transform .1s}
+.qopt:hover{border-color:var(--acc);transform:translateY(-1px)}
+.qopt span{width:26px;height:26px;border-radius:8px;background:var(--soft);color:var(--acc);display:grid;place-items:center;font-weight:800;font-size:12.5px;flex:0 0 26px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:12px}.fld label{display:block;font-size:12.5px;font-weight:700;margin-bottom:5px}
+.fld input,.fld select{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:15px}
+.summary{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px;font-size:13.5px;color:#1e293b}
+.summary strong{display:block;margin-bottom:6px;color:var(--ink)}
+.btn{width:100%;padding:14px;border:0;border-radius:12px;background:var(--acc);color:#fff;font:inherit;font-size:15.5px;font-weight:800;cursor:pointer}
+.trust{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:18px}
+.trust h3{margin:0 0 10px;font-size:16px}
+.trust ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.trust li{display:flex;align-items:flex-start;gap:9px;font-size:14px;color:#334155}
+.trust li svg{color:var(--acc);flex:0 0 16px;margin-top:3px}
+.ft{text-align:center;font-size:12px;color:var(--muted);padding-top:8px}
+</style>
+</head>
+<body id="top">
+<header class="top"><div class="top-in">
+  <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" aria-label="CommercialBuildouts" style="text-decoration:none;display:inline-flex;align-items:center">
+    <img src="https://cdn.jsdelivr.net/gh/saibuilds/dj-rpf-assets@main/commercialbuildouts-icon-transparent.png" alt="CommercialBuildouts" style="width:44px;height:44px;object-fit:contain;display:block">
+  </a>
+  <span class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> CommercialBuildouts &middot; GTA</span>
+</div></header>
+
+<main class="main">
+  <div class="hero">
+    <span class="eyebrow">Interactive GTA Cold-Chain Scope Estimator</span>
+    <h1>Cold Storage, Walk-In Coolers & Commercial Refrigeration Buildouts</h1>
+    <p class="sub">Insulated PIR metal panels, sub-floor frost-heave protection, sloped urethane cement floors, remote rooftop condensing pads, and CFIA/Public Health finishes.</p>
+  </div>
+
+  <section class="card" aria-label="Interactive Commercial Scope Estimator">
+    <div class="prog"><i id="pbar"></i></div>
+
+    <div class="st on" data-s="1">
+      <div class="step-k">Step 1 of 5 &middot; Facility Type</div>
+      <h2>Which cold-storage or refrigeration facility are you building?</h2>
+      <button type="button" class="qopt" data-f="spaceType" data-v="Walk-In Cooler / Freezer Box"><span>A</span><strong>Walk-In Cooler / Freezer Box</strong></button>
+        <button type="button" class="qopt" data-f="spaceType" data-v="Commercial Cold Storage Warehouse"><span>B</span><strong>Commercial Cold Storage Warehouse</strong></button>
+        <button type="button" class="qopt" data-f="spaceType" data-v="Grocery / Butcher / Food Commissary"><span>C</span><strong>Grocery / Butcher / Food Commissary</strong></button>
+        <button type="button" class="qopt" data-f="spaceType" data-v="Floral / Pharma / Lab Cold Room"><span>D</span><strong>Floral / Pharma / Lab Cold Room</strong></button>
+    </div>
+
+    <div class="st" data-s="2">
+      <div class="step-k">Step 2 of 5 &middot; Temperature Zone</div>
+      <h2>Which operating temperature zone is required?</h2>
+      <button type="button" class="qopt" data-f="tempZone" data-v="Chilled (+2°C to +4°C)"><span>A</span><strong>Chilled (+2°C to +4°C)</strong></button>
+        <button type="button" class="qopt" data-f="tempZone" data-v="Frozen (-18°C to -22°C)"><span>B</span><strong>Frozen (-18°C to -22°C)</strong></button>
+        <button type="button" class="qopt" data-f="tempZone" data-v="Dual-Zone (Chilled + Frozen Combo)"><span>C</span><strong>Dual-Zone (Chilled + Frozen Combo)</strong></button>
+        <button type="button" class="qopt" data-f="tempZone" data-v="Multi-Temp Warehouse / Blast Chiller"><span>D</span><strong>Multi-Temp Warehouse / Blast Chiller</strong></button>
+    </div>
+
+    <div class="st" data-s="3">
+      <div class="step-k">Step 3 of 5 &middot; Insulated Panel Footprint</div>
+      <h2>What is the approximate refrigerated box footprint?</h2>
+      <button type="button" class="qopt" data-f="panelSqft" data-v="Compact Walk-In (Under 250 sq ft)"><span>A</span><strong>Compact Walk-In (Under 250 sq ft)</strong></button>
+        <button type="button" class="qopt" data-f="panelSqft" data-v="Mid-Size Box (250 – 1,000 sq ft)"><span>B</span><strong>Mid-Size Box (250 – 1,000 sq ft)</strong></button>
+        <button type="button" class="qopt" data-f="panelSqft" data-v="Large Commissary (1,000 – 4,000 sq ft)"><span>C</span><strong>Large Commissary (1,000 – 4,000 sq ft)</strong></button>
+        <button type="button" class="qopt" data-f="panelSqft" data-v="Cold Storage Warehouse (4,000+ sq ft)"><span>D</span><strong>Cold Storage Warehouse (4,000+ sq ft)</strong></button>
+    </div>
+
+    <div class="st" data-s="4">
+      <div class="step-k">Step 4 of 5 &middot; Flooring, Frost Control & Drainage</div>
+      <h2>What slab, drainage, and flooring scope is needed?</h2>
+      <button type="button" class="qopt" data-f="floorDrain" data-v="Insulated Box Floor + Cart Ramp"><span>A</span><strong>Insulated Box Floor + Cart Ramp</strong></button>
+        <button type="button" class="qopt" data-f="floorDrain" data-v="Heated Sub-Floor + Sloped Urethane Cement"><span>B</span><strong>Heated Sub-Floor + Sloped Urethane Cement</strong></button>
+        <button type="button" class="qopt" data-f="floorDrain" data-v="Trench Drains + Washable FRP / Stainless Prep"><span>C</span><strong>Trench Drains + Washable FRP / Stainless Prep</strong></button>
+        <button type="button" class="qopt" data-f="floorDrain" data-v="Full Turnkey Mechanical + Rooftop Condenser Pad"><span>D</span><strong>Full Turnkey Mechanical + Rooftop Condenser Pad</strong></button>
+    </div>
+
+    <div class="st" data-s="5">
+      <div class="step-k">Step 5 of 5 &middot; Custom Site-Specific Estimate</div>
+      <h2>Your Instant Scope Summary &amp; Contact Details</h2>
+      <div class="summary" id="sumBox"></div>
+      <div class="fld"><label>GTA City or Commercial Plaza Address</label><input id="qcity" placeholder="e.g. Toronto, Markham, Vaughan, Mississauga"></div>
+      <div class="fld"><label>Target Opening Timeline</label><select id="qtime"><option>Immediate (Lease Signed)</option><option>Within 60–90 Days</option><option>Planning 3–6 Months Ahead</option><option>Pre-Lease Space Evaluation</option></select></div>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name" autocomplete="name"></div>
+      <div class="fld"><label>Direct Mobile / Contact Number</label><input id="qp" type="tel" placeholder="(416) 555-0199" autocomplete="tel"></div>
+      <div class="fld"><label>Work Email</label><input id="qe" type="email" placeholder="you@company.ca" autocomplete="email"></div>
+      <button type="button" class="btn" id="qgo">Request Custom Site-Specific Estimate &rarr;</button>
+    </div>
+
+    <div class="st" data-s="6">
+      <div class="step-k">Confirmed &middot; Commercial Estimating Desk</div>
+      <h2>Your Site-Specific Scope Brief Is Logged</h2>
+      <p style="margin:0;color:#334155;font-size:15px">Thank you. Our CommercialBuildouts GTA estimating team has received your technical brief and will follow up promptly to schedule your virtual drawing review or on-site walkthrough.</p>
+    </div>
+  </section>
+
+  <section class="trust">
+    <h3>Engineering &amp; Permit Checkpoints Included</h3>
+    <ul>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Cam-lock PIR/polyurethane insulated metal panels with continuous vapour-barrier sealing</span></li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Sub-floor frost-heave prevention and thermal-shock-resistant urethane cement floors</span></li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Remote rooftop condensing pads, condensate drains, and ESA 3-phase service upgrades</span></li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>OBC mechanical permits, NFPA-13 sprinkler coordination, and CFIA/Public Health compliance</span></li>
+    </ul>
+  </section>
+
+  <footer class="ft">&copy; 2026 CommercialBuildouts &middot; Serving Toronto &amp; the Greater Toronto Area</footer>
+</main>
+
+<script>
+(function(){
+  var ENDPOINT='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'commercialbuildouts.ca',funnel:'go/cold-storage-refrigeration-buildout',vertical:'cold-storage-refrigeration'};
+  function sendLead(st){
+    d.stage=st;
+    var p=JSON.stringify(d);
+    try{
+      if(navigator.sendBeacon){navigator.sendBeacon(ENDPOINT,new Blob([p],{type:'application/json'}));}
+      else{fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:p,keepalive:true});}
+    }catch(e){}
+  }
+  function show(n){
+    document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});
+    var pct=[0,20,40,60,80,95,100][n]||100;
+    document.getElementById('pbar').style.width=pct+'%';
+    if(n===5){
+      document.getElementById('sumBox').innerHTML='<strong>Instant Technical Scope Summary</strong>'+
+        'Facility: '+(d.spaceType||'—')+'<br>'+
+        'Temperature Zone: '+(d['tempZone']||'—')+'<br>'+
+        'Insulated Panel Footprint: '+(d['panelSqft']||'—')+'<br>'+
+        'Flooring, Frost Control & Drainage: '+(d['floorDrain']||'—');
+    }
+  }
+  document.querySelectorAll('.qopt').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var cur=parseInt(btn.closest('.st').getAttribute('data-s'),10);
+      d[btn.getAttribute('data-f')]=btn.getAttribute('data-v');
+      show(cur+1);
+    });
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.city=(document.getElementById('qcity').value||'').trim();
+    d.timeline=document.getElementById('qtime').value;
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your full name and contact number.');return;}
+    sendLead('estimator_submitted');
+    show(6);
+  });
+})();
+</script>
+</body>
+</html>
