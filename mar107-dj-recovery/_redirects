@@ -1,0 +1,22 @@
+# MAR-90 / MAR-107: Consolidate 10 thin reversed-slug duplicate pages -> verified HTTP 200 canonicals
+/burlington-kitchen-renovation /kitchen-renovation-burlington/ 301
+/burlington-kitchen-renovation/ /kitchen-renovation-burlington/ 301
+/newmarket-kitchen-renovation /kitchen-renovation-newmarket/ 301
+/newmarket-kitchen-renovation/ /kitchen-renovation-newmarket/ 301
+/oakville-kitchen-renovation /kitchen-renovation-oakville/ 301
+/oakville-kitchen-renovation/ /kitchen-renovation-oakville/ 301
+/oshawa-kitchen-renovation /kitchen-renovation-oshawa/ 301
+/oshawa-kitchen-renovation/ /kitchen-renovation-oshawa/ 301
+/scarborough-kitchen-renovation /kitchen-renovation-scarborough/ 301
+/scarborough-kitchen-renovation/ /kitchen-renovation-scarborough/ 301
+/vaughan-kitchen-renovation /kitchen-renovation-vaughan/ 301
+/vaughan-kitchen-renovation/ /kitchen-renovation-vaughan/ 301
+/whitby-kitchen-renovation /kitchen-renovation-whitby/ 301
+/whitby-kitchen-renovation/ /kitchen-renovation-whitby/ 301
+/woodbridge-kitchen-renovation /kitchen-renovation-woodbridge/ 301
+/woodbridge-kitchen-renovation/ /kitchen-renovation-woodbridge/ 301
+# Leaside & The Beaches have no /kitchen-renovation-<area>/ page (404), so redirect safely to /kitchen-renovation-toronto/
+/leaside-kitchen-renovation /kitchen-renovation-toronto/ 301
+/leaside-kitchen-renovation/ /kitchen-renovation-toronto/ 301
+/the-beaches-kitchen-renovation /kitchen-renovation-toronto/ 301
+/the-beaches-kitchen-renovation/ /kitchen-renovation-toronto/ 301
