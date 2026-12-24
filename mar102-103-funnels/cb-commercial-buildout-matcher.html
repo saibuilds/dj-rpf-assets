@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Commercial Buildout Scope & Timeline Matcher — Toronto & GTA | CommercialBuildouts</title>
+<title>Commercial Renovation & Buildout Project Matcher — Toronto & GTA | CommercialBuildouts</title>
 <link rel="canonical" href="https://commercialbuildouts.ca/go/commercial-buildout-matcher/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,8 +46,8 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
 <main class="main">
   <div class="hero">
     <span class="eyebrow">TURNKEY COMMERCIAL GENERAL CONTRACTING</span>
-    <h1>Plan Your GTA Commercial Buildout & Opening Timeline</h1>
-    <p>Branch by restaurant, retail, medical clinic, or office/warehouse to lock permit readiness, fixturing schedule, and turnkey scope.</p>
+    <h1>Commercial Renovation &amp; Tenant Buildouts Across the GTA &amp; Ontario</h1>
+    <p>Office, retail, restaurant, medical/dental, or warehouse — answer 3 quick questions and a commercial project manager will follow up to book a 10-minute project call or an on-site walkthrough.</p>
   </div>
   <div class="card">
     <div class="prog-wrap"><div class="prog-bar" id="pbar"></div></div>
@@ -59,7 +59,7 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
 
 <script>
 (function(){
-  var CFG={"site":"commercialbuildouts.ca","slug":"go/commercial-buildout-matcher","mode":"cb","cta":"Request Commercial Buildout Scope","brand":"CommercialBuildouts"};
+  var CFG={"site":"commercialbuildouts.ca","slug":"go/commercial-buildout-matcher","mode":"cb","cta":"Request My Project Call or Site Walkthrough","brand":"CommercialBuildouts"};
   var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
   var st={site:CFG.site,slug:CFG.slug,vertical:'mar102-103-conditional-funnel',notify:'djcustomreno@gmail.com',answers:{}};
   var stage=document.getElementById('stage'), pbar=document.getElementById('pbar');
@@ -75,7 +75,8 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
   }
   function contact(bk){
     pbar.style.width='90%';
-    stage.innerHTML='<div class="step-k">FINAL STEP</div><h2 class="step-h">Where Should We Send Your Written Scope?</h2>'
+    stage.innerHTML='<div class="step-k">FINAL STEP</div><h2 class="step-h">Where should our project lead follow up to schedule a quick call or site walkthrough?</h2>'
+      +'<p style="margin:-6px 0 14px;font-size:13.5px;color:#475569">Scope and pricing come after a short project call or site visit, once we understand your space.</p>'
       +'<div class="fld"><label>Full Name</label><input id="cn" placeholder="Your full name"></div>'
       +'<div class="fld"><label>Phone Number</label><input id="cp" type="tel" placeholder="(416) 555-0199"></div>'
       +'<div class="fld"><label>Email Address</label><input id="ce" type="email" placeholder="you@example.com"></div>'
@@ -89,7 +90,7 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
       st.name=n; st.phone=p; st.email=(document.getElementById('ce').value||'').trim(); st.city=(document.getElementById('cl').value||'').trim();
       send('submitted');
       pbar.style.width='100%';
-      stage.innerHTML='<div class="step-k">LOGGED</div><h2 class="step-h">Request Confirmed</h2><p style="margin:0;font-size:15px;color:#334155">Thank you, '+n+'. Our '+CFG.brand+' GTA desk has logged your project details and will follow up promptly with your tailored scope and consultation options.</p>';
+      stage.innerHTML='<div class="step-k">LOGGED</div><h2 class="step-h">Request Confirmed</h2><p style="margin:0;font-size:15px;color:#334155">Thank you, '+n+'. Our '+CFG.brand+' GTA desk has logged your project details and will follow up promptly to schedule a quick call or site walkthrough. Scope and pricing are confirmed after that review.</p>';
     });
   }
   function start(){
@@ -108,16 +109,16 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
         },start);
       });
     } else if(CFG.mode==='cb'){
-      opts('STEP 1 OF 4','Which commercial buildout type are you planning?',[
-        'Restaurant, Cafe or Commercial Kitchen','Retail Storefront or Showroom','Medical, Dental or Wellness Clinic','Office Fit-Out or Industrial Flex Unit'
+      opts('STEP 1 OF 4','What type of commercial space are you renovating or building out?',[
+        'Office Fit-Out or Workplace Renovation','Retail Storefront or Showroom','Restaurant, Cafe or Hospitality / Commercial Kitchen','Medical, Dental or Wellness Clinic','Industrial, Warehouse or Flex Unit'
       ],25,function(v){
         st.answers.type=v;
-        opts('STEP 2 OF 4','Approximate unit square footage?',[
+        opts('STEP 2 OF 4','Roughly how large is the space?',[
           'Under 1,500 sq. ft.','1,500 – 3,500 sq. ft.','3,500 – 8,000 sq. ft.','8,000+ sq. ft.'
         ],50,function(v2){
           st.answers.sqft=v2;
-          opts('STEP 3 OF 4','Current lease & permit drawing status?',[
-            'Lease Signed — Need Drawings & Permits','Permit Drawings Ready — Need General Contractor','Negotiating Lease — Want Pre-Lease Walkthrough','Renovating Existing Operating Space'
+          opts('STEP 3 OF 4','Where are you with your lease, drawings and permits?',[
+            'Lease Signed — In Fixturing Period, Need Drawings & Permits','Permit Drawings Ready — Looking for a General Contractor','Negotiating Lease — Want a Pre-Lease Walkthrough','Renovating an Existing Operating Space'
           ],75,function(v3){ st.answers.permit_status=v3; contact(start); },start);
         },start);
       });

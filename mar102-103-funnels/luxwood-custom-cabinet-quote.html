@@ -46,8 +46,8 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
 <main class="main">
   <div class="hero">
     <span class="eyebrow">FACTORY-DIRECT 3/4" PLYWOOD CABINETRY</span>
-    <h1>Match Your Custom GTA Kitchen Cabinet Scope</h1>
-    <p>Answer 3 quick questions — get a written factory-direct scope for custom 3/4-inch plywood cabinetry, Blum hardware, and catalyzed Italian conversion lacquer.</p>
+    <h1>Match Your Custom GTA Kitchen Cabinet Project</h1>
+    <p>Answer 3 quick questions about your custom 3/4-inch plywood cabinetry, Blum hardware, and catalyzed Italian conversion lacquer — a Luxwood specialist will follow up to schedule a quick call or design consultation.</p>
   </div>
   <div class="card">
     <div class="prog-wrap"><div class="prog-bar" id="pbar"></div></div>
@@ -59,7 +59,7 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
 
 <script>
 (function(){
-  var CFG={"site":"luxwoodkitchen.ca","slug":"go/custom-cabinet-quote","mode":"luxwood","cta":"Get My Written Custom Cabinet Scope","brand":"Luxwood Kitchens"};
+  var CFG={"site":"luxwoodkitchen.ca","slug":"go/custom-cabinet-quote","mode":"luxwood","cta":"Request My Call or Design Consultation","brand":"Luxwood Kitchens"};
   var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
   var st={site:CFG.site,slug:CFG.slug,vertical:'mar102-103-conditional-funnel',notify:'djcustomreno@gmail.com',answers:{}};
   var stage=document.getElementById('stage'), pbar=document.getElementById('pbar');
@@ -75,7 +75,8 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
   }
   function contact(bk){
     pbar.style.width='90%';
-    stage.innerHTML='<div class="step-k">FINAL STEP</div><h2 class="step-h">Where Should We Send Your Written Scope?</h2>'
+    stage.innerHTML='<div class="step-k">FINAL STEP</div><h2 class="step-h">Where should our project lead follow up to schedule a quick call or site walkthrough?</h2>'
+      +'<p style="margin:-6px 0 14px;font-size:13.5px;color:#475569">Scope and pricing come after a short project call or site visit, once we understand your space.</p>'
       +'<div class="fld"><label>Full Name</label><input id="cn" placeholder="Your full name"></div>'
       +'<div class="fld"><label>Phone Number</label><input id="cp" type="tel" placeholder="(416) 555-0199"></div>'
       +'<div class="fld"><label>Email Address</label><input id="ce" type="email" placeholder="you@example.com"></div>'
@@ -89,7 +90,7 @@ body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:va
       st.name=n; st.phone=p; st.email=(document.getElementById('ce').value||'').trim(); st.city=(document.getElementById('cl').value||'').trim();
       send('submitted');
       pbar.style.width='100%';
-      stage.innerHTML='<div class="step-k">LOGGED</div><h2 class="step-h">Request Confirmed</h2><p style="margin:0;font-size:15px;color:#334155">Thank you, '+n+'. Our '+CFG.brand+' GTA desk has logged your project details and will follow up promptly with your tailored scope and consultation options.</p>';
+      stage.innerHTML='<div class="step-k">LOGGED</div><h2 class="step-h">Request Confirmed</h2><p style="margin:0;font-size:15px;color:#334155">Thank you, '+n+'. Our '+CFG.brand+' GTA desk has logged your project details and will follow up promptly to schedule a quick call or site walkthrough. Scope and pricing are confirmed after that review.</p>';
     });
   }
   function start(){
