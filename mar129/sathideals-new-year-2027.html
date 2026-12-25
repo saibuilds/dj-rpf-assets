@@ -85,27 +85,34 @@ body.is-loading #pageShell{filter:blur(14px);transform:scale(1.01)}
 .rpf-sheen{position:relative;overflow:hidden}
 .rpf-sheen::before{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.32),transparent);animation:sheen 3.4s ease-in-out infinite;pointer-events:none}
 
-/* Exact SathiDeals Homepage Top Nav Bar with Shining Gold Logo Frame */
-.nav{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);border-bottom:2px solid var(--gold-border);box-shadow:0 4px 18px rgba(19,36,61,.07)}
-.nav-in{max-width:1140px;margin:0 auto;padding:10px 16px;min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800}
-.original-brand-logo{
-  position:relative;width:52px;height:52px;border-radius:14px;overflow:hidden;
-  background:#fff;border:2px solid var(--gold);
-  box-shadow:0 6px 16px rgba(201,151,50,.28);display:grid;place-items:center;padding:5px;flex-shrink:0;
+/* Exact Rent-to-Own Classic Distraction-Free White Header with Larger Shining Logo */
+#s-header{
+  position:sticky;top:0;z-index:1000;
+  background:#ffffff;
+  border-bottom:2px solid var(--gold-border);
+  box-shadow:0 4px 18px rgba(12,25,44,.07);
+  min-height:82px;display:flex;align-items:center;
 }
-.original-brand-logo img{width:100%;height:100%;object-fit:contain;display:block}
-.original-brand-logo::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.55) 50%,transparent 80%);animation:logoShine 3.2s ease-in-out infinite;pointer-events:none}
-.brand span{display:block;font-size:18px;font-weight:800;color:var(--navy);line-height:1.05}
-.brand small{display:block;font-size:10px;font-weight:800;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
-.nav-links{display:flex;align-items:center;gap:20px;font-size:14px;font-weight:700;color:#40516b}
-.nav-links a:hover{color:var(--gold)}
-.nav-cta{padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff!important;white-space:nowrap;border:1.5px solid var(--gold)}
-.menu-btn{display:none;background:transparent;border:0;font-size:24px;color:var(--navy);padding:6px 10px;cursor:pointer}
-@media(max-width:960px){
-  .menu-btn{display:block}
-  .nav-links{display:none;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 20px 22px;gap:14px;border-bottom:2px solid var(--gold-border);box-shadow:0 16px 32px rgba(19,36,61,.14)}
-  .nav-links.open{display:flex}
+.s-hdr-inner{width:100%;max-width:660px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.s-hdr-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.s-logo-frame{
+  position:relative;width:64px;height:64px;border-radius:16px;overflow:hidden;
+  background:#ffffff;border:2px solid var(--gold);
+  box-shadow:0 6px 18px rgba(201,151,50,.3),0 0 0 3px rgba(232,190,99,.2);
+  flex-shrink:0;display:grid;place-items:center;padding:5px;
+}
+.s-logo-frame img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 2px 5px rgba(201,151,50,.4))}
+.s-logo-frame::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.55) 50%,transparent 80%);
+  animation:logoShine 3.2s ease-in-out infinite;pointer-events:none;
+}
+.s-brand-txt b{display:block;font-size:21px;font-weight:800;color:var(--navy);line-height:1.05;letter-spacing:-.02em}
+.s-brand-txt small{display:block;font-size:10.5px;font-weight:800;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.s-hdr-trust{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--gold-soft);border:1px solid var(--gold-border);color:var(--navy);
+  padding:8px 13px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap;
 }
 
 /* RemodelProFinder Classic Centered Funnel Layout */
@@ -277,26 +284,14 @@ fbq('track','PageView');
 </div>
 
 <div id="pageShell">
-  <!-- Exact SathiDeals Homepage Top Nav Bar -->
-  <header class="nav">
-    <div class="nav-in">
-      <a class="brand" href="/" aria-label="SathiDeals home">
-        <span class="original-brand-logo">
-          <img src="/resources/logo-tiger.svg" width="52" height="52" alt="SathiDeals gold tiger and house logo" fetchpriority="high">
-        </span>
-        <span>SathiDeals<small>Toronto · Mississauga · GTA</small></span>
+  <!-- Exact Rent-to-Own Classic Funnel Header (No Nav Bar Distractions, Bigger Shining Logo) -->
+  <header id="s-header">
+    <div class="s-hdr-inner">
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="s-hdr-logo">
+        <span class="s-logo-frame"><img src="/resources/logo-tiger.svg" alt="SathiDeals" width="60" height="60" fetchpriority="high"></span>
+        <span class="s-brand-txt"><b>SathiDeals</b><small>Real Estate · Credit · Business</small></span>
       </a>
-      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰</button>
-      <nav class="nav-links" id="navLinks">
-        <a href="/#search">Buy</a>
-        <a href="/#sell">Sell</a>
-        <a href="/#mortgages">Mortgages</a>
-        <a href="/blog">Journal</a>
-        <a href="/favorites">Saved homes</a>
-        <a href="/login">Sign in</a>
-        <a href="/#about">About</a>
-        <a href="/contact" class="nav-cta">Contact Sathi</a>
-      </nav>
+      <div class="s-hdr-trust">&#10003; Serving Ontario</div>
     </div>
   </header>
 
