@@ -99,15 +99,15 @@ body.is-loading #pageShell{filter:blur(14px);transform:scale(1.01)}
   background:#ffffff;
   border-bottom:2px solid var(--gold-border);
   box-shadow:0 4px 18px rgba(12,25,44,.07);
-  min-height:82px;display:flex;align-items:center;
+  min-height:100px;display:flex;align-items:center;
 }
 .s-hdr-inner{width:100%;max-width:660px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .s-hdr-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .s-logo-frame{
-  position:relative;width:64px;height:64px;border-radius:16px;overflow:hidden;
+  position:relative;width:86px;height:86px;border-radius:18px;overflow:hidden;
   background:#ffffff;border:2px solid var(--gold);
   box-shadow:0 6px 18px rgba(201,151,50,.3),0 0 0 3px rgba(232,190,99,.2);
-  flex-shrink:0;display:grid;place-items:center;padding:5px;
+  flex-shrink:0;display:grid;place-items:center;padding:3px;
 }
 .s-logo-frame img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 2px 5px rgba(201,151,50,.4))}
 .s-logo-frame::after{
@@ -115,7 +115,7 @@ body.is-loading #pageShell{filter:blur(14px);transform:scale(1.01)}
   background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.55) 50%,transparent 80%);
   animation:logoShine 3.2s ease-in-out infinite;pointer-events:none;
 }
-.s-brand-txt b{display:block;font-size:21px;font-weight:800;color:var(--navy);line-height:1.05;letter-spacing:-.02em}
+.s-brand-txt b{display:block;font-size:23px;font-weight:800;color:var(--navy);line-height:1.05;letter-spacing:-.02em}
 .s-brand-txt small{display:block;font-size:10.5px;font-weight:800;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
 .s-hdr-trust{
   display:inline-flex;align-items:center;gap:6px;
@@ -296,7 +296,7 @@ fbq('track','PageView');
   <header id="s-header">
     <div class="s-hdr-inner">
       <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="s-hdr-logo">
-        <span class="s-logo-frame"><img src="/resources/logo-tiger.svg" alt="SathiDeals" width="60" height="60" fetchpriority="high"></span>
+        <span class="s-logo-frame"><img src="/resources/logo-tiger.svg" alt="SathiDeals" width="80" height="80" fetchpriority="high"></span>
         <span class="s-brand-txt"><b>SathiDeals</b><small>Real Estate · Credit · Business</small></span>
       </a>
       <div class="s-hdr-trust">&#10003; Serving Ontario</div>
