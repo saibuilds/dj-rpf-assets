@@ -318,7 +318,7 @@ fbq('track','PageView');
       <!-- Exact Rent-to-Own Classic Quiz Box -->
       <div class="s-quiz" id="quizBox">
         <div class="s-quiz-pill rpf-sheen">👉 Start Here — 2027 Quick Check-In</div>
-        <div class="s-quiz-step"><b>Question 1 of 5</b> &middot; takes 30 seconds</div>
+        <div class="s-quiz-step"><b>Step 1 of 3</b> &middot; takes 15 seconds</div>
         <p class="s-help-pill">I&apos;M HERE TO HELP YOU!</p>
         <h2 class="s-quiz-q">How can I help you win in 2027?</h2>
         <div class="s-answers">
@@ -408,7 +408,7 @@ fbq('track','PageView');
     <div class="fg-prog">
       <div class="fg-prog-top">
         <button type="button" class="fg-back" id="fgBack">&#8592; Back</button>
-        <span id="fgStepTxt">Step 2 of 5</span>
+        <span id="fgStepTxt">Step 2 of 3</span>
       </div>
       <div class="fg-track"><div class="fg-fill" id="fgFill" style="width:40%"></div></div>
     </div>
@@ -420,7 +420,7 @@ fbq('track','PageView');
   <div id="s-sticky">
     <div class="s-sticky-inner">
       <div class="s-sticky-q">🎄 Merry Christmas From Sathi &middot; Pick Your 2027 Goal</div>
-      <button type="button" class="s-sticky-btn rpf-sheen" id="stickyBtn">Start My 30-Second Check-In &#8250;</button>
+      <button type="button" class="s-sticky-btn rpf-sheen" id="stickyBtn">Start My 15-Second Check-In &#8250;</button>
     </div>
   </div>
 
@@ -545,103 +545,66 @@ fbq('track','PageView');
 
   function render(){
     if(st.step===2){
-      fill.style.width='40%'; stepTxt.textContent='Step 2 of 5';
-      reward.textContent='🎄 Selected: '+st.pillar+' — quick question so Sathi prepares the right options.';
-      var dq=getDetailQuestion();
-      var html='<span class="fg-eyebrow">'+dq.eyebrow+'</span><h2>'+dq.q+'</h2><p class="fg-sub">'+dq.sub+'</p>';
-      dq.opts.forEach(function(o){
-        html+='<button type="button" class="fg-btn" data-det="'+o.replace(/"/g,'&quot;')+'"><span>'+o+'</span><span class="fg-arr">&#8250;</span></button>';
-      });
-      card.innerHTML=html;
-      card.querySelectorAll('[data-det]').forEach(function(b){
-        b.addEventListener('click',function(){ st.detail=b.getAttribute('data-det'); st.step=3; render(); });
-      });
-    } else if(st.step===3){
-      fill.style.width='60%'; stepTxt.textContent='Step 3 of 5';
-      reward.textContent='📍 Almost there — tell Sathi which Ontario area you are in!';
+      fill.style.width='66%'; stepTxt.textContent='Step 2 of 3';
+      reward.textContent='🎄 Selected: '+st.pillar+' — tap your Ontario area (1 step left!)';
       var cities=['Toronto / Scarborough / North York / Etobicoke','Mississauga / Brampton (Peel)','Vaughan / Markham / Richmond Hill (York)','Oakville / Burlington / Hamilton','Ajax / Pickering / Whitby / Oshawa (Durham)','Kitchener / Waterloo / London / Ottawa / Other ON'];
-      var html='<span class="fg-eyebrow">Ontario Location</span><h2>Which Ontario City / Region?</h2><p class="fg-sub">Tap your area across Toronto, the GTA, or Ontario.</p>';
+      var html='<span class="fg-eyebrow">1 Quick Tap</span><h2>Which Ontario City / Region?</h2><p class="fg-sub">Tap your area so Sathi sends local 2027 options.</p>';
       cities.forEach(function(c){
         html+='<button type="button" class="fg-btn" data-city="'+c.replace(/"/g,'&quot;')+'"><span>'+c+'</span><span class="fg-arr">&#8250;</span></button>';
       });
       card.innerHTML=html;
       card.querySelectorAll('[data-city]').forEach(function(b){
-        b.addEventListener('click',function(){ st.city=b.getAttribute('data-city'); st.step=4; render(); });
+        b.addEventListener('click',function(){ st.city=b.getAttribute('data-city'); st.step=3; render(); });
       });
-    } else if(st.step===4){
-      fill.style.width='80%'; stepTxt.textContent='Step 4 of 5';
-      reward.textContent='📅 Last quick question before we send your check-in to Sathi!';
-      var times=['ASAP / Early 2027 (Jan–Feb)','Spring 2027 (Mar–May)','Summer / Fall 2027','No rush — just exploring options'];
-      var html='<span class="fg-eyebrow">Your Pace</span><h2>When would you like to get started?</h2><p class="fg-sub">Zero pressure — we move at your exact timeline.</p>';
-      times.forEach(function(t){
-        html+='<button type="button" class="fg-btn" data-tm="'+t.replace(/"/g,'&quot;')+'"><span>'+t+'</span><span class="fg-arr">&#8250;</span></button>';
-      });
-      card.innerHTML=html;
-      card.querySelectorAll('[data-tm]').forEach(function(b){
-        b.addEventListener('click',function(){
-          st.timeline=b.getAttribute('data-tm');
-          st.step=45; render();
-        });
-      });
-    } else if(st.step===45){
-      fill.style.width='90%'; stepTxt.textContent='Matching...';
-      reward.textContent='✨ Preparing your 2027 check-in summary for Sathi...';
-      card.innerHTML='<div style="text-align:center;padding:12px 0"><div class="fg-spin"></div><h2>Preparing Your 2027 Check-In</h2><div class="fg-check-row on">&#10003; Goal: '+st.pillar+'</div><div class="fg-check-row" id="chk2">&#10003; Area: '+st.city+'</div><div class="fg-check-row" id="chk3">&#10003; Routing directly to Sathi</div></div>';
-      setTimeout(function(){ var c2=document.getElementById('chk2'); if(c2)c2.classList.add('on'); },350);
-      setTimeout(function(){ var c3=document.getElementById('chk3'); if(c3)c3.classList.add('on'); },700);
-      setTimeout(function(){ st.step=5; render(); },1100);
-    } else if(st.step===5){
-      fill.style.width='96%'; stepTxt.textContent='Final Step';
-      reward.textContent='🎁 Done! Leave your details so Sathi can reach out personally.';
+    } else if(st.step===3){
+      fill.style.width='94%'; stepTxt.textContent='Final Step (10 sec)';
+      reward.textContent='🎁 Almost done! Just drop your Name & Phone — Sathi replies personally.';
       card.innerHTML=''
-        +'<span class="fg-eyebrow">Direct To Sathi</span>'
+        +'<span class="fg-eyebrow">Direct To Sathi · Zero Pressure</span>'
         +'<h2>Where Should Sathi Reach You?</h2>'
-        +'<p class="fg-sub">Warm wishes for 2027 — Sathi will follow up personally at your pace.</p>'
-        +'<div class="fg-cert"><div class="fg-cert-top">Your 2027 Check-In Summary</div>'
-        +'<b>Goal:</b> '+st.pillar+'<br><b>Focus:</b> '+st.detail+'<br><b>Area:</b> '+st.city+' &middot; <b>Pace:</b> '+st.timeline+'</div>'
+        +'<p class="fg-sub">No long forms — just your name &amp; number and Sathi will connect at your pace.</p>'
+        +'<div class="fg-cert"><div class="fg-cert-top">Your 2027 Check-In</div>'
+        +'<b>Goal:</b> '+st.pillar+'<br><b>Area:</b> '+st.city+'</div>'
         +'<form id="leadForm" novalidate>'
-        +'<label class="fg-lbl" for="fName">Your Name *</label><input class="fg-in" id="fName" required placeholder="First &amp; last name" autocomplete="name">'
-        +'<label class="fg-lbl" for="fPhone">Phone Number *</label><input class="fg-in" id="fPhone" type="tel" required placeholder="(647) 555-0199" autocomplete="tel">'
-        +'<label class="fg-lbl" for="fEmail">Email Address</label><input class="fg-in" id="fEmail" type="email" placeholder="you@example.com" autocomplete="email">'
-        +'<label class="fg-lbl" for="fHeard">How did you hear about SathiDeals? (Optional)</label>'
-        +'<select class="fg-in" id="fHeard"><option value="">Select an option</option><option value="Sathi Christmas Card / Text">Sathi Christmas Card / Text</option><option value="Past Client / Friend Referral">Past Client / Friend Referral</option><option value="Instagram / Facebook">Instagram / Facebook</option><option value="Google Search">Google Search</option><option value="ChatGPT / Gemini / Perplexity">ChatGPT / Gemini / Perplexity</option></select>'
+        +'<label class="fg-lbl" for="fName">Your Name *</label><input class="fg-in" id="fName" required placeholder="First name" autocomplete="name">'
+        +'<label class="fg-lbl" for="fPhone">Phone / WhatsApp Number *</label><input class="fg-in" id="fPhone" type="tel" required placeholder="(647) 555-0199" autocomplete="tel">'
+        +'<label class="fg-lbl" for="fEmail">Email (Optional)</label><input class="fg-in" id="fEmail" type="email" placeholder="Optional" autocomplete="email">'
         +'<div class="fg-err" id="fErr" hidden></div>'
-        +'<button type="submit" class="fg-cta rpf-sheen" id="fSub">Send My 2027 Check-In To Sathi &#8250;</button>'
+        +'<button type="submit" class="fg-cta rpf-sheen" id="fSub">Send To Sathi Now &#8250;</button>'
         +'</form>';
       document.getElementById('leadForm').addEventListener('submit',function(e){
         e.preventDefault();
         var nm=document.getElementById('fName').value.trim();
         var ph=document.getElementById('fPhone').value.trim();
         var em=document.getElementById('fEmail').value.trim();
-        var hd=document.getElementById('fHeard').value;
         var err=document.getElementById('fErr');
         if(!nm||!ph){ err.textContent='Please enter your name and phone number so Sathi can reach you.'; err.hidden=false; return; }
         err.hidden=true;
         var sub=document.getElementById('fSub');
         sub.disabled=true; sub.textContent='Sending to Sathi...';
-        st.name=nm; st.phone=ph; st.email=em; st.heard=hd;
+        st.name=nm; st.phone=ph; st.email=em;
         var payload={
           brand:'sathideals.ca',
           site:'sathideals.ca',
-          source:'new-year-2027-santa-rpf-funnel',
+          source:'new-year-2027-santa-vtb-lowfriction',
           page:location.href,
           name:nm,
           phone:ph,
           email:em,
           city:st.city,
           service:st.pillar,
-          timeline:st.timeline,
-          lead_source_detail:hd||'Sathi Christmas Card / Text',
-          notes:'Pillar: '+st.pillar+' | Focus: '+st.detail+' | Area: '+st.city+' | Pace: '+st.timeline+(hd?' | Source: '+hd:'')
+          timeline:'2027',
+          lead_source_detail:'Sathi Christmas Card / WhatsApp',
+          notes:'Pillar: '+st.pillar+' | Area: '+st.city
         };
         var body=JSON.stringify(payload);
-        try{if(typeof fbq==='function'){fbq('track','Lead',{content_name:'santa-2027-funnel',content_category:st.pillar});}}catch(_){}
+        try{if(typeof fbq==='function'){fbq('track','Lead',{content_name:'santa-2027-vtb-funnel',content_category:st.pillar});}}catch(_){}
         try{if(navigator.sendBeacon){navigator.sendBeacon('https://lead-intake.sathideals.ca/api/lead',new Blob([body],{type:'application/json'}));}}catch(_){}
         fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true})
           .catch(function(){})
-          .finally(function(){ st.step=6; render(); });
+          .finally(function(){ st.step=4; render(); });
       });
-    } else if(st.step===6){
+    } else if(st.step===4){
       fill.style.width='100%'; stepTxt.textContent='Sent to Sathi ✓';
       reward.textContent='🎄 Merry Christmas & Happy New Year 2027, '+st.name+'!';
       card.innerHTML=''
@@ -649,7 +612,7 @@ fbq('track','PageView');
         +'<h2>Thank You — Merry Christmas &amp; Happy 2027!</h2>'
         +'<p class="fg-sub">Your note went straight to Sathi. Wishing you and your family health, joy, and a great 2027 — Sathi will connect with you personally.</p>'
         +'<div class="fg-cert"><div class="fg-cert-top">Confirmed For '+st.name+'</div>'
-        +'<b>Goal:</b> '+st.pillar+'<br><b>Focus:</b> '+st.detail+'<br><b>Area:</b> '+st.city+' &middot; <b>Pace:</b> '+st.timeline+'</div>'
+        +'<b>Goal:</b> '+st.pillar+'<br><b>Area:</b> '+st.city+'</div>'
         +'<a class="fg-cta rpf-sheen" style="display:flex;align-items:center;justify-content:center;margin-bottom:12px" href="https://wa.me/16478382378?text=Merry%20Christmas%20Sathi!%20I%20just%20submitted%20my%202027%20check-in." target="_blank" rel="noopener">💬 Message Sathi on WhatsApp Now</a>'
         +'<a class="fg-btn" style="margin-bottom:0" href="/ontario-opportunities/"><span>Explore Ontario Programs</span><span class="fg-arr">&#8250;</span></a>';
     }
