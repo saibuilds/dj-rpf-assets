@@ -560,9 +560,9 @@ fbq('track','PageView');
   function render(){
     if(st.step===2){
       fill.style.width='66%'; stepTxt.textContent='Step 2 of 3';
-      reward.textContent='🎄 Selected: '+st.pillar+' — tap your Ontario area (1 step left!)';
+      reward.textContent='🎄 Selected: '+st.pillar+' — tap your area in Ontario (1 step left!)';
       var cities=['Toronto / Scarborough / North York / Etobicoke','Mississauga / Brampton (Peel)','Vaughan / Markham / Richmond Hill (York)','Oakville / Burlington / Hamilton','Ajax / Pickering / Whitby / Oshawa (Durham)','Kitchener / Waterloo / London / Ottawa / Other ON'];
-      var html='<span class="fg-eyebrow">1 Quick Tap</span><h2>Which Ontario City / Region?</h2><p class="fg-sub">Tap your area so Sathi sends local 2027 options.</p>';
+      var html='<span class="fg-eyebrow">1 Quick Tap</span><h2>Which City / Region?</h2><p class="fg-sub">Tap your area so Sathi sends local 2027 options.</p>';
       cities.forEach(function(c){
         html+='<button type="button" class="fg-btn" data-city="'+c.replace(/"/g,'&quot;')+'"><span>'+c+'</span><span class="fg-arr">&#8250;</span></button>';
       });
